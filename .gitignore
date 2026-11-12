@@ -1,0 +1,20 @@
+# Python & Virtual Environment
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Data Mentah Sensitif (Kepatuhan UU PDP No. 27 Tahun 2022)
+data/raw_*.csv
+data/raw_*.xlsx
+*.log

@@ -1,12 +1,20 @@
-numpy>=1.24.0
-pandas>=2.0.0
-scikit-learn>=1.3.0
-optuna>=3.5.0
-joblib>=1.3.0
-streamlit>=1.30.0
-fastapi>=0.109.0
-uvicorn>=0.27.0
-pydantic>=2.5.0
-matplotlib>=3.7.0
-seaborn>=0.12.0
-openpyxl>=3.1.0
+# Dependensi Lingkungan Komputasi & Deployment Microservice
+# Repositori: bit-sla-dispatch-ml-pipeline (Kelompok 04 - Kelas 12.8A.12)
+# Objek Riset: PT Bringin Inti Teknologi (BIT) - Divisi IT Operational (DIIO SME)
+# Python >= 3.10
+
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.4.2
+scipy==1.13.0
+joblib==1.4.2
+optuna==3.6.1
+shap==0.45.1
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+pydantic==2.7.1
+streamlit==1.35.0
+httpx==0.27.0
+pytest==8.2.0
+matplotlib==3.8.4
+seaborn==0.13.2
